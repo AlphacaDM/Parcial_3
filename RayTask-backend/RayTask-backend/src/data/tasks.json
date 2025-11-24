@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "title": "Primer tarea",
+    "description": "Descripción de prueba",
+    "status": "todo",
+    "userId": 1
+  }
+]
